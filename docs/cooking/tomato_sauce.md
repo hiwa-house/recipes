@@ -3,7 +3,7 @@
 
 ## ℹ️ info
 * About 120 minutes  
-* Makes 1 3/4 quarts  
+* Makes 4x 24oz jars and 1x 16oz jar
 
 ## 📋 ingredients
 - [ ] **3	cans**	crushed peeled tomatoes *(28 oz, x3)*
